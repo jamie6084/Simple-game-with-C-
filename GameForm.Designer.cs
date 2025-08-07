@@ -45,7 +45,7 @@ namespace SlingshotGame
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 600);
             this.Name = "GameForm";
-            this.Text = "Slingshot Reaction Game";
+            this.Text = "Slingshot Dirt Duel";
             this.ResumeLayout(false);
         }
 

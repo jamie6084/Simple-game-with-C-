@@ -1,0 +1,36 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:fluent="clr-namespace:Avalonia.Themes.Fluent;assembly=Avalonia.Themes.Fluent"
+             x:Class="CrossPlatformGame.App">
+  <Application.Styles>
+    <fluent:FluentTheme />
+    <Style Selector="TextBlock">
+      <Setter Property="FontFamily" Value="Arial, 'Helvetica Neue', 'Segoe UI', sans-serif"/>
+    </Style>
+    <Style Selector="Button">
+      <Setter Property="FontFamily" Value="Arial, 'Helvetica Neue', 'Segoe UI', sans-serif"/>
+      <Setter Property="Background" Value="#38B000"/>
+      <Setter Property="Foreground" Value="White"/>
+      <Setter Property="Padding" Value="12"/>
+      <Setter Property="CornerRadius" Value="8"/>
+    </Style>
+    <Style Selector="Button:pointerover">
+      <Setter Property="Background" Value="#2F8F00"/>
+    </Style>
+    <Style Selector="Button:pressed">
+      <Setter Property="Background" Value="#256D00"/>
+    </Style>
+    <Style Selector="TextBox">
+      <Setter Property="FontFamily" Value="Arial, 'Helvetica Neue', 'Segoe UI', sans-serif"/>
+      <Setter Property="Padding" Value="10"/>
+      <Setter Property="CornerRadius" Value="6"/>
+      <Setter Property="BorderBrush" Value="#BBBBBB"/>
+      <Setter Property="BorderThickness" Value="1"/>
+    </Style>
+    <Style Selector="TextBox:focus">
+      <Setter Property="BorderBrush" Value="#38B000"/>
+      <Setter Property="BorderThickness" Value="2"/>
+    </Style>
+  </Application.Styles>
+</Application>
+

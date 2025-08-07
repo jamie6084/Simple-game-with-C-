@@ -1,0 +1,84 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/jamieparke/Desktop/GitHub Projects/Simple Game with C sharp/Simple-game-with-C-/CrossPlatformGame/CrossPlatformGame.csproj": {}
+  },
+  "projects": {
+    "/Users/jamieparke/Desktop/GitHub Projects/Simple Game with C sharp/Simple-game-with-C-/CrossPlatformGame/CrossPlatformGame.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/jamieparke/Desktop/GitHub Projects/Simple Game with C sharp/Simple-game-with-C-/CrossPlatformGame/CrossPlatformGame.csproj",
+        "projectName": "CrossPlatformGame",
+        "projectPath": "/Users/jamieparke/Desktop/GitHub Projects/Simple Game with C sharp/Simple-game-with-C-/CrossPlatformGame/CrossPlatformGame.csproj",
+        "packagesPath": "/Users/jamieparke/.nuget/packages/",
+        "outputPath": "/Users/jamieparke/Desktop/GitHub Projects/Simple Game with C sharp/Simple-game-with-C-/CrossPlatformGame/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/jamieparke/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.0.10, )"
+            },
+            "Avalonia.Desktop": {
+              "target": "Package",
+              "version": "[11.0.10, )"
+            },
+            "Avalonia.Skia": {
+              "target": "Package",
+              "version": "[11.0.10, )"
+            },
+            "Avalonia.Themes.Fluent": {
+              "target": "Package",
+              "version": "[11.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/jamieparke/.dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
